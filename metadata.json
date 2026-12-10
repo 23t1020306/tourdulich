@@ -1,0 +1,8 @@
+{
+  "name": "HUE TRAVEL",
+  "description": "Discover the Timeless Beauty — Curated heritage itineraries, Perfume River experiences, and local concierge in Hue, Vietnam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

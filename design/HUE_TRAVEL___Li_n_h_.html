@@ -1,0 +1,512 @@
+<!DOCTYPE html><html lang="vi" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HUE TRAVEL — Liên hệ &amp; Tư vấn</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b03c403e32e66b44===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'imperial-green': '#283D32',
+        'royal-gold': '#D7B77A',
+        'warm-cream': '#F5F0E6',
+        'light-primary': '#12271D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#283D32',
+        'light-on-primary-container': '#D0E8D9',
+        'light-secondary': '#735B27',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEDB9B',
+        'light-on-secondary-container': '#402D00',
+        'light-tertiary': '#351C1D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#4D3132',
+        'light-on-tertiary-container': '#FFDADA',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#FEF9EF',
+        'light-on-background': '#1D1C16',
+        'light-surface': '#FEF9EF',
+        'light-surface-dim': '#DEDAD0',
+        'light-surface-bright': '#FEF9EF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F3E9',
+        'light-surface-container': '#F2EDE3',
+        'light-surface-container-high': '#EDE8DE',
+        'light-surface-container-highest': '#E7E2D8',
+        'light-on-surface': '#1D1C16',
+        'light-surface-variant': '#DEE4DE',
+        'light-on-surface-variant': '#424844',
+        'light-outline': '#737874',
+        'light-outline-variant': '#C2C8C2',
+        'light-inverse-surface': '#32302A',
+        'light-inverse-on-surface': '#F5F0E6',
+        'light-inverse-primary': '#B4CCBD',
+        'dark-primary': '#B4CCBD',
+        'dark-on-primary': '#20352A',
+        'dark-primary-container': '#283D32',
+        'dark-on-primary-container': '#D0E8D9',
+        'dark-secondary': '#E3C284',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#5A4311',
+        'dark-on-secondary-container': '#FFDEA2',
+        'dark-tertiary': '#E6BCBD',
+        'dark-on-tertiary': '#44292A',
+        'dark-tertiary-container': '#4D3132',
+        'dark-on-tertiary-container': '#FFDADA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#14130E',
+        'dark-on-background': '#E7E2D8',
+        'dark-surface': '#14130E',
+        'dark-surface-dim': '#14130E',
+        'dark-surface-bright': '#3B3932',
+        'dark-surface-container-lowest': '#0F0E09',
+        'dark-surface-container-low': '#1D1C16',
+        'dark-surface-container': '#21201A',
+        'dark-surface-container-high': '#2B2A24',
+        'dark-surface-container-highest': '#36352E',
+        'dark-on-surface': '#E7E2D8',
+        'dark-surface-variant': '#424844',
+        'dark-on-surface-variant': '#C2C8C2',
+        'dark-outline': '#8C928D',
+        'dark-outline-variant': '#424844',
+        'dark-inverse-surface': '#E7E2D8',
+        'dark-inverse-on-surface': '#32302A',
+        'dark-inverse-primary': '#4D6357',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@500;600;700&amp;family=Commissioner:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation (Shell Parity) -->
+    <header class="sticky top-0 z-30 border-b border-light-outline-variant bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="../hue-travel-home/HueTravelHome.html" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrANccS1OI-amPuE-aNZ-9Hg4ZLyQalR5cL_vp_VXB5E521J79Kw0c6MDFcMHOYI68u1r1-HKUmOtNtbJJMJZNHaoWwADgtWji5m3nRuvhMmrgh7uIaaDa409LUCY5iRBBWi_JUluWA6j0knDD6yNbHEJy6QovvUurtQgyJv86wV3I8F8SLTppoG32g6sQSMTut2RQ_1qddWr2YVdcyH4P6PhHj3c5nKMwmhCjCBam4FRwHLvcft0fZMbRI" alt="Logo HUE TRAVEL" class="w-11 h-11 rounded object-cover border border-light-outline-variant" data-stitch-original-src="d9e96bb232e5cf24===../../images/hue_travel_logo.jpg">
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary tracking-wide">HUE TRAVEL</span>
+            <span data-design-text-token="label-sm" class="hidden sm:block font-label text-label-sm text-light-secondary">Discover the Timeless Beauty</span>
+          </div>
+        </a>
+
+        <nav aria-label="Điều hướng chính" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../hue-destinations/HueDestinations.html" data-i18n="nav_heritage" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change">Di sản</a>
+          <a href="../hue-experiences/HueExperiences.html" data-i18n="nav_experiences" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change">Trải nghiệm</a>
+          <a href="../hue-itinerary/HueItinerary.html" data-i18n="nav_itinerary" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change">Lịch trình</a>
+          <a href="#lien-he-chinh" data-i18n="nav_contact" aria-current="page" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary pb-0.5 transition-colors duration-state-change ease-state-change">Liên hệ</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: chip-action -->
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" id="lang-toggle" class="hidden sm:inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-1.5 font-label text-label-md text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-body-md text-light-secondary" aria-hidden="true">language</span>
+            <span data-design-text-token="label-md" id="lang-label">VI / EN</span>
+          </button>
+
+          <!-- COMPONENT: button-primary -->
+          <a href="../hue-itinerary/HueItinerary.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded bg-light-primary text-light-on-primary px-4 py-2 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg" data-i18n="cta_book">Đặt lịch</span>
+          </a>
+
+          <button type="button" id="mobile-menu-btn" aria-label="Mở menu điều hướng" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-menu" aria-label="Điều hướng di động" class="hidden md:hidden border-t border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-md">
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="../hue-destinations/HueDestinations.html" data-i18n="nav_heritage" class="mobile-nav-link py-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary">Di sản</a>
+          <a href="../hue-experiences/HueExperiences.html" data-i18n="nav_experiences" class="mobile-nav-link py-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary">Trải nghiệm</a>
+          <a href="../hue-itinerary/HueItinerary.html" data-i18n="nav_itinerary" class="mobile-nav-link py-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary">Lịch trình</a>
+          <a href="#lien-he-chinh" data-i18n="nav_contact" class="mobile-nav-link py-gutter-xs font-label text-label-lg text-light-primary">Liên hệ</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="lien-he-chinh" class="flex-1">
+
+      <!-- Page Header -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pt-section pb-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" data-i18n="contact_eyebrow" class="font-label text-label-md text-light-secondary uppercase tracking-widest">
+            LIÊN HỆ &amp; TƯ VẤN HÀNH TRÌNH
+          </span>
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" data-i18n="contact_title" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+            Kết nối cùng Đội ngũ HUE TRAVEL
+          </h1>
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" data-i18n="contact_subtitle" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+            Đội ngũ tư vấn bản địa tại Huế luôn sẵn sàng hỗ trợ thiết kế lịch trình riêng, đặt vé di tích, thuyền rồng sông Hương và hướng dẫn viên song ngữ.
+          </p>
+        </div>
+      </section>
+
+      <!-- Inquiry Form & Office Info -->
+      <section class="bg-light-surface-container-low border-y border-light-outline-variant py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left 7 Columns: Consultation Form -->
+          <div class="lg:col-span-7 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-1 border-b border-light-outline-variant pb-gutter-md">
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface" data-i18n="form_heading">Gửi yêu cầu tư vấn</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant" data-i18n="form_subheading">Phản hồi trong vòng 2 giờ làm việc qua email hoặc điện thoại.</p>
+            </div>
+
+            <!-- Topic Chips -->
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface" data-i18n="form_topic">Chủ đề quan tâm</span>
+              <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Chọn chủ đề tư vấn">
+                <button type="button" aria-pressed="true" data-topic="Tư vấn lịch trình" class="topic-chip inline-flex items-center rounded-full bg-light-primary-container text-light-on-primary-container px-4 py-1.5 font-label text-label-md transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-md">Tư vấn lịch trình</span>
+                </button>
+                <button type="button" aria-pressed="false" data-topic="Đặt tour riêng" class="topic-chip inline-flex items-center rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-1.5 font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                  <span data-design-text-token="label-md">Đặt tour riêng</span>
+                </button>
+                <button type="button" aria-pressed="false" data-topic="Hỗ trợ vé di tích" class="topic-chip inline-flex items-center rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-1.5 font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                  <span data-design-text-token="label-md">Hỗ trợ vé di tích</span>
+                </button>
+                <button type="button" aria-pressed="false" data-topic="Hợp tác lữ hành" class="topic-chip inline-flex items-center rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-1.5 font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                  <span data-design-text-token="label-md">Hợp tác lữ hành</span>
+                </button>
+              </div>
+            </div>
+
+            <form id="contact-form" class="flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-1">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface" data-i18n="field_name">Họ và tên</span>
+                  <input type="text" id="contact-name" required placeholder="Nguyễn Minh Anh" class="rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-3 py-2 focus:border-light-primary focus:ring-light-primary">
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface" data-i18n="field_phone">Số điện thoại / WhatsApp</span>
+                  <input type="tel" id="contact-phone" required placeholder="+84 912 345 678" class="rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-3 py-2 tabular-nums focus:border-light-primary focus:ring-light-primary">
+                </label>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-1">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface" data-i18n="field_email">Email</span>
+                  <input type="email" id="contact-email" required placeholder="minhanh@example.vn" class="rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-3 py-2 focus:border-light-primary focus:ring-light-primary">
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface" data-i18n="field_date">Ngày dự kiến đến Huế</span>
+                  <input type="date" id="contact-date" class="rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-3 py-2 focus:border-light-primary focus:ring-light-primary">
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-1">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface" data-i18n="field_message">Nội dung yêu cầu</span>
+                <textarea id="contact-message" rows="4" required placeholder="Chia sẻ số lượng khách, điểm đến mong muốn hoặc yêu cầu đặc biệt..." class="rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-3 py-2 focus:border-light-primary focus:ring-light-primary"></textarea>
+              </label>
+
+              <div class="flex items-center justify-end pt-gutter-xs">
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded bg-light-primary text-light-on-primary px-4 py-2 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                  <span data-design-text-token="label-lg" data-i18n="btn_send">Gửi yêu cầu</span>
+                </button>
+              </div>
+            </form>
+
+            <div id="contact-success" class="hidden flex-col gap-gutter-xs rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-lg">
+              <div class="flex items-center gap-gutter-xs text-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">check_circle</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Đã gửi yêu cầu thành công</h3>
+              </div>
+              <p id="contact-success-text" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty"></p>
+            </div>
+          </div>
+
+          <!-- Right 5 Columns: Office Details & Pickup Hubs -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-xl flex flex-col gap-gutter-md">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase" data-i18n="office_eyebrow">VĂN PHÒNG TẠI HUẾ</span>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Trung tâm Đón tiếp Khách hàng</h2>
+
+              <div class="flex flex-col gap-gutter-md pt-gutter-xs border-t border-light-outline-variant">
+                <div class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-md text-light-secondary mt-0.5" aria-hidden="true">location_on</span>
+                  <div class="flex flex-col">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Địa chỉ</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">24 Lê Lợi, Phường Vĩnh Ninh, Thành phố Huế</span>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-md text-light-secondary mt-0.5" aria-hidden="true">call</span>
+                  <div class="flex flex-col">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Hotline &amp; WhatsApp</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">+84 234 382 1993</span>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-md text-light-secondary mt-0.5" aria-hidden="true">mail</span>
+                  <div class="flex flex-col">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Email</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">hello@huetravel.vn</span>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-md text-light-secondary mt-0.5" aria-hidden="true">schedule</span>
+                  <div class="flex flex-col">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Giờ mở cửa</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">07:30 – 20:00 hằng ngày</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Pickup Hubs Card -->
+            <div class="rounded-lg bg-imperial-green text-light-on-primary-container p-gutter-xl flex flex-col gap-gutter-md">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-royal-gold uppercase">ĐIỂM ĐÓN TRUNG TÂM</span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-primary">Kết nối Thuận tiện tại Huế</h3>
+              <div class="flex flex-col gap-gutter-sm border-t border-light-outline pt-gutter-md">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">Bến thuyền Tòa Khâm</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-royal-gold tabular-nums">3 phút</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">Ga Huế</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-royal-gold tabular-nums">5 phút</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">Sân bay Quốc tế Phú Bài</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-royal-gold tabular-nums">25 phút</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section">
+        <div class="flex flex-col gap-gutter-lg max-w-3xl">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface" data-i18n="faq_heading">Câu hỏi Thường gặp</h2>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <details class="rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-md" open>
+              <summary class="cursor-pointer font-title text-title-md text-light-on-surface">
+                HUE TRAVEL có hỗ trợ hướng dẫn viên tiếng Anh hoặc tiếng Pháp không?
+              </summary>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant pt-gutter-sm text-pretty">
+                Có. Đội ngũ hướng dẫn viên của chúng tôi thông thạo tiếng Việt, tiếng Anh và tiếng Pháp, am hiểu sâu về lịch sử triều Nguyễn và văn hóa cố đô.
+              </p>
+            </details>
+
+            <details class="rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-md">
+              <summary class="cursor-pointer font-title text-title-md text-light-on-surface">
+                Nên đặt du thuyền Sông Hương và bữa tối cung đình trước bao lâu?
+              </summary>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant pt-gutter-sm text-pretty">
+                Bạn nên đặt trước ít nhất 24–48 giờ (hoặc 5–7 ngày vào dịp Festival Huế và cuối tuần) để giữ thuyền rồng riêng và khung giờ hoàng hôn đẹp nhất.
+              </p>
+            </details>
+
+            <details class="rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-md">
+              <summary class="cursor-pointer font-title text-title-md text-light-on-surface">
+                Chính sách đổi lịch như thế nào nếu thời tiết tại Huế có mưa?
+              </summary>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant pt-gutter-sm text-pretty">
+                HUE TRAVEL hỗ trợ đổi ngày tham quan miễn phí hoặc điều chỉnh sang các trải nghiệm trong nhà như nhà rường, thưởng trà và ẩm thực cung đình.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer (Shell Parity) -->
+    <footer id="lien-he" class="bg-light-primary text-light-on-primary border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrANccS1OI-amPuE-aNZ-9Hg4ZLyQalR5cL_vp_VXB5E521J79Kw0c6MDFcMHOYI68u1r1-HKUmOtNtbJJMJZNHaoWwADgtWji5m3nRuvhMmrgh7uIaaDa409LUCY5iRBBWi_JUluWA6j0knDD6yNbHEJy6QovvUurtQgyJv86wV3I8F8SLTppoG32g6sQSMTut2RQ_1qddWr2YVdcyH4P6PhHj3c5nKMwmhCjCBam4FRwHLvcft0fZMbRI" alt="HUE TRAVEL" class="w-12 h-12 rounded object-cover border border-royal-gold" data-stitch-original-src="d9e96bb232e5cf24===../../images/hue_travel_logo.jpg">
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">HUE TRAVEL — Du lịch Huế</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container">Discover the Timeless Beauty · Thành phố Huế, Việt Nam</span>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container">hello@huetravel.vn</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container tabular-nums">+84 234 382 1993</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      // 1. Topic chips
+      let selectedTopic = 'Tư vấn lịch trình';
+      const topicChips = document.querySelectorAll('.topic-chip');
+      topicChips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          selectedTopic = chip.getAttribute('data-topic') || 'Tư vấn lịch trình';
+          topicChips.forEach((c) => {
+            const active = c === chip;
+            c.setAttribute('aria-pressed', String(active));
+            if (active) {
+              c.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+              c.classList.add('bg-light-primary-container', 'text-light-on-primary-container');
+            } else {
+              c.classList.remove('bg-light-primary-container', 'text-light-on-primary-container');
+              c.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+            }
+          });
+        });
+      });
+
+      // 2. Contact form submit
+      const contactDate = document.getElementById('contact-date');
+      if (contactDate) {
+        const today = new Date().toISOString().split('T')[0];
+        contactDate.setAttribute('min', today);
+        contactDate.value = today;
+      }
+
+      const form = document.getElementById('contact-form');
+      const successBox = document.getElementById('contact-success');
+      const successText = document.getElementById('contact-success-text');
+      if (form) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('contact-name').value.trim();
+          const email = document.getElementById('contact-email').value.trim();
+          if (successBox && successText) {
+            successText.textContent =
+              currentLang === 'en'
+                ? `Thank you ${name}. Your inquiry regarding "${selectedTopic}" has been sent. Our Hue concierge will reply to ${email} within 2 hours.`
+                : `Cảm ơn ${name}. Yêu cầu "${selectedTopic}" của bạn đã được chuyển tới đội ngũ tại Huế và sẽ được phản hồi qua ${email} trong vòng 2 giờ.`;
+            successBox.classList.remove('hidden');
+            successBox.classList.add('flex');
+          }
+        });
+      }
+
+      // 3. Mobile menu
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', () => {
+          const isHidden = mobileMenu.classList.toggle('hidden');
+          mobileBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+      }
+
+      // 4. VI / EN Toggle
+      let currentLang = 'vi';
+      const dict = {
+        vi: {
+          nav_heritage: 'Di sản', nav_experiences: 'Trải nghiệm', nav_itinerary: 'Lịch trình', nav_contact: 'Liên hệ', cta_book: 'Đặt lịch',
+          contact_eyebrow: 'LIÊN HỆ & TƯ VẤN HÀNH TRÌNH', contact_title: 'Kết nối cùng Đội ngũ HUE TRAVEL',
+          contact_subtitle: 'Đội ngũ tư vấn bản địa tại Huế luôn sẵn sàng hỗ trợ thiết kế lịch trình riêng, đặt vé di tích, thuyền rồng sông Hương và hướng dẫn viên song ngữ.',
+          form_heading: 'Gửi yêu cầu tư vấn', form_subheading: 'Phản hồi trong vòng 2 giờ làm việc qua email hoặc điện thoại.',
+          form_topic: 'Chủ đề quan tâm', field_name: 'Họ và tên', field_phone: 'Số điện thoại / WhatsApp', field_email: 'Email', field_date: 'Ngày dự kiến đến Huế', field_message: 'Nội dung yêu cầu', btn_send: 'Gửi yêu cầu',
+          office_eyebrow: 'VĂN PHÒNG TẠI HUẾ', faq_heading: 'Câu hỏi Thường gặp'
+        },
+        en: {
+          nav_heritage: 'Heritage', nav_experiences: 'Experiences', nav_itinerary: 'Itinerary', nav_contact: 'Contact', cta_book: 'Book now',
+          contact_eyebrow: 'CONTACT & CONCIERGE', contact_title: 'Connect with HUE TRAVEL',
+          contact_subtitle: 'Our local Hue team is ready to tailor private itineraries, heritage passes, Perfume River dragon boats, and bilingual guides.',
+          form_heading: 'Send an inquiry', form_subheading: 'We respond within 2 business hours by email or phone.',
+          form_topic: 'Topic', field_name: 'Full name', field_phone: 'Phone / WhatsApp', field_email: 'Email', field_date: 'Planned arrival date', field_message: 'Your message', btn_send: 'Send inquiry',
+          office_eyebrow: 'HUE OFFICE', faq_heading: 'Frequently Asked Questions'
+        }
+      };
+      const langToggle = document.getElementById('lang-toggle');
+      const langLabel = document.getElementById('lang-label');
+      if (langToggle) {
+        langToggle.addEventListener('click', () => {
+          currentLang = currentLang === 'vi' ? 'en' : 'vi';
+          document.documentElement.lang = currentLang;
+          if (langLabel) langLabel.textContent = currentLang === 'vi' ? 'VI / EN' : 'EN / VI';
+          const t = dict[currentLang];
+          document.querySelectorAll('[data-i18n]').forEach((el) => {
+            const k = el.getAttribute('data-i18n');
+            if (t[k]) el.textContent = t[k];
+          });
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
